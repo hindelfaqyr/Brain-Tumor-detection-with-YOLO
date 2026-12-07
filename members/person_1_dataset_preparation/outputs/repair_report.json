@@ -1,0 +1,12 @@
+{
+    "created_empty_labels": [
+        "image(55).txt",
+        "image(61).txt"
+    ],
+    "quarantined_orphan_labels": [
+        "image(53).txt",
+        "image(60).txt"
+    ],
+    "original_dataset_modified": false,
+    "status": "provisional repair"
+}

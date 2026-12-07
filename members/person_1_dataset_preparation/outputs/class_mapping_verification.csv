@@ -1,0 +1,16 @@
+split,folder,class_id,class_name,boxes
+Train,Glioma,0,Glioma,1347
+Train,Glioma,3,Pituitary,152
+Train,Glioma,1,Meningioma,3
+Train,Meningioma,1,Meningioma,1478
+Train,Meningioma,0,Glioma,2
+Train,Meningioma,3,Pituitary,103
+Train,No Tumor,2,No Tumor,711
+Train,Pituitary,3,Pituitary,1520
+Train,Pituitary,1,Meningioma,1
+Val,Glioma,0,Glioma,153
+Val,Glioma,3,Pituitary,12
+Val,Meningioma,1,Meningioma,142
+Val,Meningioma,3,Pituitary,6
+Val,No Tumor,2,No Tumor,100
+Val,Pituitary,3,Pituitary,143

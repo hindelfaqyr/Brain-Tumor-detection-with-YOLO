@@ -1,0 +1,258 @@
+split,folder,file,classes,boxes
+Train,Glioma,Tr-gl_0121.txt,Glioma + Pituitary,3
+Train,Glioma,Tr-gl_0265.txt,Glioma + Pituitary,3
+Train,Glioma,Tr-gl_0461.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_0470.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_0471.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_0473.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_0483.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_0484.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_0485.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_0486.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_0487.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_0499.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_0500.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_0501.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_0502.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_0564.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_0565.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_0566.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_0574.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_0575.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_0642.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_0643.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_0665.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_0666.txt,Glioma + Pituitary,3
+Train,Glioma,Tr-gl_0790.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_0807.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_0808.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_0914.txt,Glioma + Pituitary,3
+Train,Glioma,Tr-gl_1061.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_1062.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_1170.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_1186.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_1187.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_1193.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_1195.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_1201.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_1202.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_1232.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_1247.txt,Glioma + Pituitary,4
+Train,Glioma,gg (118).txt,Glioma + Pituitary,2
+Train,Glioma,gg (129).txt,Glioma + Pituitary,2
+Train,Glioma,gg (139).txt,Glioma + Pituitary,2
+Train,Glioma,gg (143).txt,Glioma + Pituitary,2
+Train,Glioma,gg (159).txt,Glioma + Pituitary,2
+Train,Glioma,gg (160).txt,Glioma + Pituitary,2
+Train,Glioma,gg (161).txt,Glioma + Pituitary,2
+Train,Glioma,gg (164).txt,Glioma + Pituitary,2
+Train,Glioma,gg (165).txt,Glioma + Pituitary,2
+Train,Glioma,gg (166).txt,Glioma + Pituitary,2
+Train,Glioma,gg (167).txt,Glioma + Pituitary,2
+Train,Glioma,gg (169).txt,Glioma + Pituitary,3
+Train,Glioma,gg (170).txt,Glioma + Pituitary,2
+Train,Glioma,gg (171).txt,Glioma + Pituitary,3
+Train,Glioma,gg (252).txt,Glioma + Pituitary,2
+Train,Glioma,gg (253).txt,Glioma + Pituitary,2
+Train,Glioma,gg (275).txt,Glioma + Pituitary,3
+Train,Glioma,gg (276).txt,Glioma + Pituitary,2
+Train,Glioma,gg (28).txt,Glioma + Pituitary,3
+Train,Glioma,gg (289).txt,Glioma + Pituitary,2
+Train,Glioma,gg (290).txt,Glioma + Pituitary,2
+Train,Glioma,gg (291).txt,Glioma + Pituitary,2
+Train,Glioma,gg (292).txt,Glioma + Pituitary,2
+Train,Glioma,gg (294).txt,Glioma + Pituitary,2
+Train,Glioma,gg (297).txt,Glioma + Pituitary,2
+Train,Glioma,gg (298).txt,Glioma + Pituitary,2
+Train,Glioma,gg (304).txt,Glioma + Pituitary,2
+Train,Glioma,gg (306).txt,Glioma + Pituitary,2
+Train,Glioma,gg (318).txt,Glioma + Pituitary,2
+Train,Glioma,gg (326).txt,Glioma + Pituitary,2
+Train,Glioma,gg (327).txt,Glioma + Pituitary,2
+Train,Glioma,gg (36).txt,Glioma + Pituitary,2
+Train,Glioma,gg (365).txt,Glioma + Pituitary,2
+Train,Glioma,gg (366).txt,Glioma + Pituitary,2
+Train,Glioma,gg (373).txt,Glioma + Pituitary,3
+Train,Glioma,gg (374).txt,Glioma + Pituitary,3
+Train,Glioma,gg (379).txt,Glioma + Pituitary,2
+Train,Glioma,gg (380).txt,Glioma + Pituitary,2
+Train,Glioma,gg (389).txt,Glioma + Pituitary,2
+Train,Glioma,gg (399).txt,Glioma + Pituitary,2
+Train,Glioma,gg (400).txt,Glioma + Pituitary,2
+Train,Glioma,gg (401).txt,Glioma + Pituitary,2
+Train,Glioma,gg (402).txt,Glioma + Pituitary,2
+Train,Glioma,gg (408).txt,Glioma + Pituitary,3
+Train,Glioma,gg (410).txt,Glioma + Pituitary,2
+Train,Glioma,gg (421).txt,Glioma + Pituitary,4
+Train,Glioma,gg (431).txt,Glioma + Pituitary,4
+Train,Glioma,gg (432).txt,Glioma + Pituitary,4
+Train,Glioma,gg (445).txt,Glioma + Pituitary,2
+Train,Glioma,gg (446).txt,Glioma + Pituitary,2
+Train,Glioma,gg (453).txt,Glioma + Pituitary,2
+Train,Glioma,gg (454).txt,Glioma + Pituitary,2
+Train,Glioma,gg (455).txt,Glioma + Pituitary,2
+Train,Glioma,gg (456).txt,Glioma + Pituitary,2
+Train,Glioma,gg (471).txt,Glioma + Pituitary,3
+Train,Glioma,gg (533).txt,Glioma + Pituitary,2
+Train,Glioma,gg (559).txt,Glioma + Pituitary,3
+Train,Glioma,gg (56).txt,Glioma + Pituitary,2
+Train,Glioma,gg (58).txt,Glioma + Pituitary,2
+Train,Glioma,gg (602).txt,Glioma + Pituitary,2
+Train,Glioma,gg (630).txt,Glioma + Pituitary,2
+Train,Glioma,gg (675).txt,Glioma + Pituitary,2
+Train,Glioma,gg (676).txt,Glioma + Pituitary,2
+Train,Glioma,gg (677).txt,Glioma + Pituitary,2
+Train,Glioma,gg (678).txt,Glioma + Pituitary,2
+Train,Glioma,gg (679).txt,Glioma + Pituitary,2
+Train,Glioma,gg (685).txt,Glioma + Pituitary,2
+Train,Glioma,gg (686).txt,Glioma + Pituitary,2
+Train,Glioma,gg (687).txt,Glioma + Pituitary,2
+Train,Glioma,gg (691).txt,Glioma + Pituitary,2
+Train,Glioma,gg (692).txt,Glioma + Pituitary,2
+Train,Glioma,gg (693).txt,Glioma + Pituitary,2
+Train,Glioma,gg (710).txt,Glioma + Pituitary,2
+Train,Glioma,gg (711).txt,Glioma + Pituitary,2
+Train,Glioma,gg (713).txt,Glioma + Pituitary,2
+Train,Glioma,gg (719).txt,Glioma + Pituitary,2
+Train,Glioma,gg (720).txt,Glioma + Pituitary,2
+Train,Glioma,gg (725).txt,Glioma + Pituitary,2
+Train,Glioma,gg (733).txt,Glioma + Pituitary,2
+Train,Glioma,gg (734).txt,Glioma + Pituitary,2
+Train,Glioma,gg (755).txt,Glioma + Pituitary,2
+Train,Glioma,gg (775).txt,Glioma + Pituitary,2
+Train,Glioma,gg (776).txt,Glioma + Pituitary,2
+Train,Glioma,gg (777).txt,Glioma + Pituitary,2
+Train,Glioma,gg (778).txt,Glioma + Pituitary,2
+Train,Glioma,gg (781).txt,Glioma + Pituitary,3
+Train,Glioma,gg (782).txt,Glioma + Pituitary,3
+Train,Glioma,gg (788).txt,Glioma + Pituitary,3
+Train,Glioma,gg (793).txt,Glioma + Pituitary,2
+Train,Glioma,gg (799).txt,Glioma + Pituitary,3
+Train,Glioma,gg (800).txt,Glioma + Pituitary,2
+Train,Glioma,gg (801).txt,Glioma + Pituitary,2
+Train,Glioma,gg (806).txt,Glioma + Pituitary,2
+Train,Glioma,gg (807).txt,Glioma + Pituitary,2
+Train,Glioma,gg (809).txt,Glioma + Pituitary,2
+Train,Glioma,gg (810).txt,Glioma + Pituitary,2
+Train,Glioma,gg (811).txt,Glioma + Pituitary,2
+Train,Glioma,gg (812).txt,Glioma + Pituitary,2
+Train,Glioma,Te-gl_0036.txt,Glioma + Pituitary,2
+Train,Glioma,Te-gl_0041.txt,Glioma + Meningioma,4
+Train,Glioma,Te-gl_0042.txt,Glioma + Pituitary,2
+Train,Glioma,Te-gl_0048.txt,Glioma + Pituitary,2
+Train,Glioma,Te-gl_0060.txt,Glioma + Pituitary,2
+Train,Glioma,Te-gl_0061.txt,Glioma + Pituitary,2
+Train,Glioma,Te-gl_0065.txt,Glioma + Pituitary,2
+Train,Glioma,Te-gl_0067.txt,Glioma + Pituitary,2
+Train,Glioma,Te-gl_0122.txt,Glioma + Pituitary,2
+Train,Glioma,Te-gl_0129.txt,Glioma + Pituitary,2
+Train,Glioma,Te-gl_0138.txt,Glioma + Pituitary,2
+Train,Glioma,Te-gl_0142.txt,Glioma + Pituitary,2
+Train,Glioma,Tr-gl_0115.txt,Glioma + Pituitary,2
+Train,Meningioma,Tr-me_0417.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0430.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0436.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0468.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0515.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0516.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0517.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0529.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0551.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0554.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0561.txt,Meningioma + Pituitary,5
+Train,Meningioma,Tr-me_0562.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0619.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0683.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0685.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0741.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0747.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0767.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0768.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0770.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0777.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0782.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0783.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0788.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0844.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0848.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0884.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0887.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0900.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0908.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0930.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0931.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0932.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0949.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0951.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0956.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0961.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0964.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_0965.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_1014.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_1038.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_1041.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_1042.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_1131.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_1134.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_1182.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_1210.txt,Meningioma + Pituitary,2
+Train,Meningioma,Tr-me_1214.txt,Meningioma + Pituitary,2
+Train,Meningioma,m (26).txt,Meningioma + Pituitary,2
+Train,Meningioma,m (44).txt,Meningioma + Pituitary,2
+Train,Meningioma,m (81).txt,Meningioma + Pituitary,2
+Train,Meningioma,m1(10).txt,Meningioma + Pituitary,2
+Train,Meningioma,m1(113).txt,Meningioma + Pituitary,2
+Train,Meningioma,m2 (117).txt,Meningioma + Pituitary,2
+Train,Meningioma,m2 (118).txt,Meningioma + Pituitary,2
+Train,Meningioma,m2 (125).txt,Meningioma + Pituitary,2
+Train,Meningioma,m2 (133).txt,Meningioma + Pituitary,2
+Train,Meningioma,m2 (155).txt,Meningioma + Pituitary,2
+Train,Meningioma,m2 (156).txt,Meningioma + Pituitary,2
+Train,Meningioma,m2 (159).txt,Meningioma + Pituitary,2
+Train,Meningioma,m2 (160).txt,Meningioma + Pituitary,2
+Train,Meningioma,m2 (161).txt,Meningioma + Pituitary,2
+Train,Meningioma,m2 (163).txt,Meningioma + Pituitary,2
+Train,Meningioma,m2 (175).txt,Meningioma + Pituitary,2
+Train,Meningioma,m2 (22).txt,Meningioma + Pituitary,2
+Train,Meningioma,m2 (23).txt,Meningioma + Pituitary,3
+Train,Meningioma,m2 (24).txt,Meningioma + Pituitary,3
+Train,Meningioma,m2 (25).txt,Meningioma + Pituitary,2
+Train,Meningioma,m2 (87).txt,Meningioma + Pituitary,2
+Train,Meningioma,m3 (104).txt,Meningioma + Pituitary,3
+Train,Meningioma,m3 (113).txt,Meningioma + Pituitary,5
+Train,Meningioma,m3 (114).txt,Meningioma + Pituitary,2
+Train,Meningioma,m3 (127).txt,Meningioma + Pituitary,2
+Train,Meningioma,m3 (162).txt,Meningioma + Pituitary,2
+Train,Meningioma,m3 (169).txt,Meningioma + Pituitary,2
+Train,Meningioma,m3 (188).txt,Meningioma + Pituitary,2
+Train,Meningioma,m3 (189).txt,Meningioma + Pituitary,2
+Train,Meningioma,m3 (203).txt,Meningioma + Pituitary,2
+Train,Meningioma,m3 (245).txt,Meningioma + Pituitary,2
+Train,Meningioma,m3 (47).txt,Meningioma + Pituitary,2
+Train,Meningioma,m3 (50).txt,Meningioma + Pituitary,2
+Train,Meningioma,m3 (54).txt,Meningioma + Pituitary,2
+Train,Meningioma,m3 (55).txt,Meningioma + Pituitary,2
+Train,Meningioma,m3 (73).txt,Meningioma + Pituitary,2
+Train,Meningioma,m3 (78).txt,Meningioma + Pituitary,2
+Train,Meningioma,m3 (79).txt,Meningioma + Pituitary,2
+Train,Meningioma,m3 (86).txt,Meningioma + Pituitary,2
+Train,Meningioma,m3 (87).txt,Meningioma + Pituitary,2
+Train,Meningioma,m3 (97).txt,Meningioma + Pituitary,2
+Val,Glioma,Tr-gl_0343.txt,Glioma + Pituitary,2
+Val,Glioma,Tr-gl_0474.txt,Glioma + Pituitary,2
+Val,Glioma,Tr-gl_1171.txt,Glioma + Pituitary,2
+Val,Glioma,gg (140).txt,Glioma + Pituitary,2
+Val,Glioma,gg (27).txt,Glioma + Pituitary,3
+Val,Glioma,gg (277).txt,Glioma + Pituitary,2
+Val,Glioma,gg (305).txt,Glioma + Pituitary,2
+Val,Glioma,gg (317).txt,Glioma + Pituitary,2
+Val,Glioma,gg (324).txt,Glioma + Pituitary,2
+Val,Glioma,gg (409).txt,Glioma + Pituitary,3
+Val,Glioma,gg (558).txt,Glioma + Pituitary,2
+Val,Glioma,gg (81).txt,Glioma + Pituitary,2
+Val,Meningioma,Tr-meTr_0004.txt,Meningioma + Pituitary,2
+Val,Meningioma,Tr-me_1096.txt,Meningioma + Pituitary,2
+Val,Meningioma,Tr-me_1116.txt,Meningioma + Pituitary,2
+Val,Meningioma,m (15).txt,Meningioma + Pituitary,3
+Val,Meningioma,m (45).txt,Meningioma + Pituitary,2
+Val,Meningioma,m (82).txt,Meningioma + Pituitary,2

@@ -1,0 +1,280 @@
+split,folder_class,expected_class,actual_class,image,image_path,label,line
+Train,Glioma,Glioma,Pituitary,Tr-gl_0121.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_0121.jpg,Tr-gl_0121.txt,3
+Train,Glioma,Glioma,Pituitary,Tr-gl_0265.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_0265.jpg,Tr-gl_0265.txt,3
+Train,Glioma,Glioma,Pituitary,Tr-gl_0461.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_0461.jpg,Tr-gl_0461.txt,2
+Train,Glioma,Glioma,Pituitary,Tr-gl_0470.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_0470.jpg,Tr-gl_0470.txt,1
+Train,Glioma,Glioma,Pituitary,Tr-gl_0471.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_0471.jpg,Tr-gl_0471.txt,2
+Train,Glioma,Glioma,Pituitary,Tr-gl_0473.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_0473.jpg,Tr-gl_0473.txt,2
+Train,Glioma,Glioma,Pituitary,Tr-gl_0483.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_0483.jpg,Tr-gl_0483.txt,1
+Train,Glioma,Glioma,Pituitary,Tr-gl_0484.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_0484.jpg,Tr-gl_0484.txt,2
+Train,Glioma,Glioma,Pituitary,Tr-gl_0485.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_0485.jpg,Tr-gl_0485.txt,2
+Train,Glioma,Glioma,Pituitary,Tr-gl_0486.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_0486.jpg,Tr-gl_0486.txt,1
+Train,Glioma,Glioma,Pituitary,Tr-gl_0487.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_0487.jpg,Tr-gl_0487.txt,2
+Train,Glioma,Glioma,Pituitary,Tr-gl_0499.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_0499.jpg,Tr-gl_0499.txt,2
+Train,Glioma,Glioma,Pituitary,Tr-gl_0500.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_0500.jpg,Tr-gl_0500.txt,2
+Train,Glioma,Glioma,Pituitary,Tr-gl_0501.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_0501.jpg,Tr-gl_0501.txt,2
+Train,Glioma,Glioma,Pituitary,Tr-gl_0502.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_0502.jpg,Tr-gl_0502.txt,1
+Train,Glioma,Glioma,Pituitary,Tr-gl_0564.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_0564.jpg,Tr-gl_0564.txt,2
+Train,Glioma,Glioma,Pituitary,Tr-gl_0565.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_0565.jpg,Tr-gl_0565.txt,1
+Train,Glioma,Glioma,Pituitary,Tr-gl_0566.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_0566.jpg,Tr-gl_0566.txt,2
+Train,Glioma,Glioma,Pituitary,Tr-gl_0574.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_0574.jpg,Tr-gl_0574.txt,1
+Train,Glioma,Glioma,Pituitary,Tr-gl_0575.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_0575.jpg,Tr-gl_0575.txt,2
+Train,Glioma,Glioma,Pituitary,Tr-gl_0642.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_0642.jpg,Tr-gl_0642.txt,2
+Train,Glioma,Glioma,Pituitary,Tr-gl_0643.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_0643.jpg,Tr-gl_0643.txt,2
+Train,Glioma,Glioma,Pituitary,Tr-gl_0665.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_0665.jpg,Tr-gl_0665.txt,1
+Train,Glioma,Glioma,Pituitary,Tr-gl_0666.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_0666.jpg,Tr-gl_0666.txt,3
+Train,Glioma,Glioma,Pituitary,Tr-gl_0790.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_0790.jpg,Tr-gl_0790.txt,2
+Train,Glioma,Glioma,Pituitary,Tr-gl_0807.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_0807.jpg,Tr-gl_0807.txt,2
+Train,Glioma,Glioma,Pituitary,Tr-gl_0808.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_0808.jpg,Tr-gl_0808.txt,1
+Train,Glioma,Glioma,Pituitary,Tr-gl_0914.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_0914.jpg,Tr-gl_0914.txt,3
+Train,Glioma,Glioma,Pituitary,Tr-gl_1061.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_1061.jpg,Tr-gl_1061.txt,2
+Train,Glioma,Glioma,Pituitary,Tr-gl_1062.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_1062.jpg,Tr-gl_1062.txt,2
+Train,Glioma,Glioma,Meningioma,Tr-gl_1167.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_1167.jpg,Tr-gl_1167.txt,1
+Train,Glioma,Glioma,Pituitary,Tr-gl_1170.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_1170.jpg,Tr-gl_1170.txt,2
+Train,Glioma,Glioma,Pituitary,Tr-gl_1186.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_1186.jpg,Tr-gl_1186.txt,2
+Train,Glioma,Glioma,Pituitary,Tr-gl_1187.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_1187.jpg,Tr-gl_1187.txt,2
+Train,Glioma,Glioma,Pituitary,Tr-gl_1193.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_1193.jpg,Tr-gl_1193.txt,2
+Train,Glioma,Glioma,Pituitary,Tr-gl_1195.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_1195.jpg,Tr-gl_1195.txt,2
+Train,Glioma,Glioma,Pituitary,Tr-gl_1201.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_1201.jpg,Tr-gl_1201.txt,2
+Train,Glioma,Glioma,Pituitary,Tr-gl_1202.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_1202.jpg,Tr-gl_1202.txt,2
+Train,Glioma,Glioma,Pituitary,Tr-gl_1232.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_1232.jpg,Tr-gl_1232.txt,2
+Train,Glioma,Glioma,Pituitary,Tr-gl_1247.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_1247.jpg,Tr-gl_1247.txt,4
+Train,Glioma,Glioma,Pituitary,gg (118).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (118).jpg,gg (118).txt,2
+Train,Glioma,Glioma,Pituitary,gg (129).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (129).jpg,gg (129).txt,2
+Train,Glioma,Glioma,Pituitary,gg (139).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (139).jpg,gg (139).txt,2
+Train,Glioma,Glioma,Pituitary,gg (143).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (143).jpg,gg (143).txt,2
+Train,Glioma,Glioma,Pituitary,gg (159).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (159).jpg,gg (159).txt,2
+Train,Glioma,Glioma,Pituitary,gg (160).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (160).jpg,gg (160).txt,2
+Train,Glioma,Glioma,Pituitary,gg (161).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (161).jpg,gg (161).txt,1
+Train,Glioma,Glioma,Pituitary,gg (164).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (164).jpg,gg (164).txt,2
+Train,Glioma,Glioma,Pituitary,gg (165).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (165).jpg,gg (165).txt,2
+Train,Glioma,Glioma,Pituitary,gg (166).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (166).jpg,gg (166).txt,2
+Train,Glioma,Glioma,Pituitary,gg (167).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (167).jpg,gg (167).txt,1
+Train,Glioma,Glioma,Pituitary,gg (169).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (169).jpg,gg (169).txt,3
+Train,Glioma,Glioma,Pituitary,gg (170).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (170).jpg,gg (170).txt,2
+Train,Glioma,Glioma,Pituitary,gg (171).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (171).jpg,gg (171).txt,3
+Train,Glioma,Glioma,Pituitary,gg (252).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (252).jpg,gg (252).txt,2
+Train,Glioma,Glioma,Pituitary,gg (253).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (253).jpg,gg (253).txt,2
+Train,Glioma,Glioma,Pituitary,gg (275).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (275).jpg,gg (275).txt,2
+Train,Glioma,Glioma,Pituitary,gg (275).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (275).jpg,gg (275).txt,3
+Train,Glioma,Glioma,Pituitary,gg (276).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (276).jpg,gg (276).txt,2
+Train,Glioma,Glioma,Pituitary,gg (278).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (278).jpg,gg (278).txt,1
+Train,Glioma,Glioma,Pituitary,gg (28).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (28).jpg,gg (28).txt,3
+Train,Glioma,Glioma,Pituitary,gg (289).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (289).jpg,gg (289).txt,2
+Train,Glioma,Glioma,Pituitary,gg (290).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (290).jpg,gg (290).txt,2
+Train,Glioma,Glioma,Pituitary,gg (291).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (291).jpg,gg (291).txt,2
+Train,Glioma,Glioma,Pituitary,gg (292).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (292).jpg,gg (292).txt,2
+Train,Glioma,Glioma,Pituitary,gg (294).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (294).jpg,gg (294).txt,2
+Train,Glioma,Glioma,Pituitary,gg (297).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (297).jpg,gg (297).txt,1
+Train,Glioma,Glioma,Pituitary,gg (298).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (298).jpg,gg (298).txt,2
+Train,Glioma,Glioma,Pituitary,gg (304).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (304).jpg,gg (304).txt,2
+Train,Glioma,Glioma,Pituitary,gg (306).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (306).jpg,gg (306).txt,2
+Train,Glioma,Glioma,Pituitary,gg (318).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (318).jpg,gg (318).txt,1
+Train,Glioma,Glioma,Pituitary,gg (326).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (326).jpg,gg (326).txt,2
+Train,Glioma,Glioma,Pituitary,gg (327).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (327).jpg,gg (327).txt,2
+Train,Glioma,Glioma,Pituitary,gg (36).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (36).jpg,gg (36).txt,2
+Train,Glioma,Glioma,Pituitary,gg (365).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (365).jpg,gg (365).txt,2
+Train,Glioma,Glioma,Pituitary,gg (366).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (366).jpg,gg (366).txt,2
+Train,Glioma,Glioma,Pituitary,gg (373).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (373).jpg,gg (373).txt,2
+Train,Glioma,Glioma,Pituitary,gg (374).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (374).jpg,gg (374).txt,2
+Train,Glioma,Glioma,Pituitary,gg (379).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (379).jpg,gg (379).txt,2
+Train,Glioma,Glioma,Pituitary,gg (380).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (380).jpg,gg (380).txt,2
+Train,Glioma,Glioma,Pituitary,gg (389).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (389).jpg,gg (389).txt,2
+Train,Glioma,Glioma,Pituitary,gg (399).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (399).jpg,gg (399).txt,2
+Train,Glioma,Glioma,Pituitary,gg (400).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (400).jpg,gg (400).txt,2
+Train,Glioma,Glioma,Pituitary,gg (401).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (401).jpg,gg (401).txt,2
+Train,Glioma,Glioma,Pituitary,gg (402).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (402).jpg,gg (402).txt,2
+Train,Glioma,Glioma,Pituitary,gg (408).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (408).jpg,gg (408).txt,3
+Train,Glioma,Glioma,Pituitary,gg (410).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (410).jpg,gg (410).txt,2
+Train,Glioma,Glioma,Pituitary,gg (421).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (421).jpg,gg (421).txt,4
+Train,Glioma,Glioma,Pituitary,gg (431).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (431).jpg,gg (431).txt,4
+Train,Glioma,Glioma,Pituitary,gg (432).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (432).jpg,gg (432).txt,1
+Train,Glioma,Glioma,Pituitary,gg (445).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (445).jpg,gg (445).txt,2
+Train,Glioma,Glioma,Pituitary,gg (446).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (446).jpg,gg (446).txt,2
+Train,Glioma,Glioma,Pituitary,gg (453).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (453).jpg,gg (453).txt,2
+Train,Glioma,Glioma,Pituitary,gg (454).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (454).jpg,gg (454).txt,2
+Train,Glioma,Glioma,Pituitary,gg (455).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (455).jpg,gg (455).txt,2
+Train,Glioma,Glioma,Pituitary,gg (456).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (456).jpg,gg (456).txt,2
+Train,Glioma,Glioma,Pituitary,gg (471).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (471).jpg,gg (471).txt,3
+Train,Glioma,Glioma,Pituitary,gg (533).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (533).jpg,gg (533).txt,2
+Train,Glioma,Glioma,Pituitary,gg (559).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (559).jpg,gg (559).txt,3
+Train,Glioma,Glioma,Pituitary,gg (56).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (56).jpg,gg (56).txt,2
+Train,Glioma,Glioma,Pituitary,gg (58).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (58).jpg,gg (58).txt,2
+Train,Glioma,Glioma,Pituitary,gg (602).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (602).jpg,gg (602).txt,2
+Train,Glioma,Glioma,Pituitary,gg (630).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (630).jpg,gg (630).txt,2
+Train,Glioma,Glioma,Pituitary,gg (675).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (675).jpg,gg (675).txt,2
+Train,Glioma,Glioma,Pituitary,gg (676).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (676).jpg,gg (676).txt,2
+Train,Glioma,Glioma,Pituitary,gg (677).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (677).jpg,gg (677).txt,2
+Train,Glioma,Glioma,Pituitary,gg (678).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (678).jpg,gg (678).txt,2
+Train,Glioma,Glioma,Pituitary,gg (679).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (679).jpg,gg (679).txt,2
+Train,Glioma,Glioma,Pituitary,gg (685).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (685).jpg,gg (685).txt,2
+Train,Glioma,Glioma,Pituitary,gg (686).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (686).jpg,gg (686).txt,2
+Train,Glioma,Glioma,Pituitary,gg (687).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (687).jpg,gg (687).txt,2
+Train,Glioma,Glioma,Pituitary,gg (691).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (691).jpg,gg (691).txt,2
+Train,Glioma,Glioma,Pituitary,gg (692).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (692).jpg,gg (692).txt,2
+Train,Glioma,Glioma,Pituitary,gg (693).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (693).jpg,gg (693).txt,2
+Train,Glioma,Glioma,Pituitary,gg (710).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (710).jpg,gg (710).txt,2
+Train,Glioma,Glioma,Pituitary,gg (711).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (711).jpg,gg (711).txt,2
+Train,Glioma,Glioma,Pituitary,gg (713).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (713).jpg,gg (713).txt,2
+Train,Glioma,Glioma,Pituitary,gg (719).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (719).jpg,gg (719).txt,2
+Train,Glioma,Glioma,Pituitary,gg (720).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (720).jpg,gg (720).txt,1
+Train,Glioma,Glioma,Pituitary,gg (725).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (725).jpg,gg (725).txt,2
+Train,Glioma,Glioma,Pituitary,gg (733).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (733).jpg,gg (733).txt,2
+Train,Glioma,Glioma,Pituitary,gg (734).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (734).jpg,gg (734).txt,2
+Train,Glioma,Glioma,Pituitary,gg (755).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (755).jpg,gg (755).txt,2
+Train,Glioma,Glioma,Pituitary,gg (775).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (775).jpg,gg (775).txt,2
+Train,Glioma,Glioma,Pituitary,gg (776).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (776).jpg,gg (776).txt,2
+Train,Glioma,Glioma,Pituitary,gg (777).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (777).jpg,gg (777).txt,2
+Train,Glioma,Glioma,Pituitary,gg (778).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (778).jpg,gg (778).txt,2
+Train,Glioma,Glioma,Pituitary,gg (781).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (781).jpg,gg (781).txt,3
+Train,Glioma,Glioma,Pituitary,gg (782).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (782).jpg,gg (782).txt,2
+Train,Glioma,Glioma,Pituitary,gg (788).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (788).jpg,gg (788).txt,3
+Train,Glioma,Glioma,Pituitary,gg (793).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (793).jpg,gg (793).txt,2
+Train,Glioma,Glioma,Pituitary,gg (799).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (799).jpg,gg (799).txt,2
+Train,Glioma,Glioma,Pituitary,gg (799).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (799).jpg,gg (799).txt,3
+Train,Glioma,Glioma,Pituitary,gg (800).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (800).jpg,gg (800).txt,1
+Train,Glioma,Glioma,Pituitary,gg (801).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (801).jpg,gg (801).txt,2
+Train,Glioma,Glioma,Pituitary,gg (806).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (806).jpg,gg (806).txt,2
+Train,Glioma,Glioma,Pituitary,gg (807).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (807).jpg,gg (807).txt,2
+Train,Glioma,Glioma,Pituitary,gg (809).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (809).jpg,gg (809).txt,2
+Train,Glioma,Glioma,Pituitary,gg (810).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (810).jpg,gg (810).txt,1
+Train,Glioma,Glioma,Pituitary,gg (811).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (811).jpg,gg (811).txt,2
+Train,Glioma,Glioma,Pituitary,gg (812).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/gg (812).jpg,gg (812).txt,2
+Train,Glioma,Glioma,Pituitary,Te-gl_0036.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Te-gl_0036.jpg,Te-gl_0036.txt,2
+Train,Glioma,Glioma,Meningioma,Te-gl_0041.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Te-gl_0041.jpg,Te-gl_0041.txt,4
+Train,Glioma,Glioma,Pituitary,Te-gl_0042.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Te-gl_0042.jpg,Te-gl_0042.txt,2
+Train,Glioma,Glioma,Meningioma,Te-gl_0043.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Te-gl_0043.jpg,Te-gl_0043.txt,1
+Train,Glioma,Glioma,Pituitary,Te-gl_0048.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Te-gl_0048.jpg,Te-gl_0048.txt,2
+Train,Glioma,Glioma,Pituitary,Te-gl_0060.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Te-gl_0060.jpg,Te-gl_0060.txt,2
+Train,Glioma,Glioma,Pituitary,Te-gl_0061.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Te-gl_0061.jpg,Te-gl_0061.txt,2
+Train,Glioma,Glioma,Pituitary,Te-gl_0065.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Te-gl_0065.jpg,Te-gl_0065.txt,2
+Train,Glioma,Glioma,Pituitary,Te-gl_0067.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Te-gl_0067.jpg,Te-gl_0067.txt,2
+Train,Glioma,Glioma,Pituitary,Te-gl_0122.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Te-gl_0122.jpg,Te-gl_0122.txt,2
+Train,Glioma,Glioma,Pituitary,Te-gl_0129.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Te-gl_0129.jpg,Te-gl_0129.txt,2
+Train,Glioma,Glioma,Pituitary,Te-gl_0138.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Te-gl_0138.jpg,Te-gl_0138.txt,2
+Train,Glioma,Glioma,Pituitary,Te-gl_0142.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Te-gl_0142.jpg,Te-gl_0142.txt,2
+Train,Glioma,Glioma,Pituitary,Tr-gl_0115.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Glioma/images/Tr-gl_0115.jpg,Tr-gl_0115.txt,2
+Train,Meningioma,Meningioma,Glioma,Tr-me_0023.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0023.jpg,Tr-me_0023.txt,1
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0119.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0119.jpg,Tr-me_0119.txt,1
+Train,Meningioma,Meningioma,Glioma,Tr-me_0385.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0385.jpg,Tr-me_0385.txt,1
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0417.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0417.jpg,Tr-me_0417.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0430.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0430.jpg,Tr-me_0430.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0436.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0436.jpg,Tr-me_0436.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0468.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0468.jpg,Tr-me_0468.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0515.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0515.jpg,Tr-me_0515.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0516.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0516.jpg,Tr-me_0516.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0517.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0517.jpg,Tr-me_0517.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0529.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0529.jpg,Tr-me_0529.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0551.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0551.jpg,Tr-me_0551.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0554.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0554.jpg,Tr-me_0554.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0561.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0561.jpg,Tr-me_0561.txt,5
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0562.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0562.jpg,Tr-me_0562.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0619.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0619.jpg,Tr-me_0619.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0683.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0683.jpg,Tr-me_0683.txt,1
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0685.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0685.jpg,Tr-me_0685.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0741.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0741.jpg,Tr-me_0741.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0747.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0747.jpg,Tr-me_0747.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0767.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0767.jpg,Tr-me_0767.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0768.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0768.jpg,Tr-me_0768.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0770.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0770.jpg,Tr-me_0770.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0777.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0777.jpg,Tr-me_0777.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0782.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0782.jpg,Tr-me_0782.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0783.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0783.jpg,Tr-me_0783.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0788.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0788.jpg,Tr-me_0788.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0844.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0844.jpg,Tr-me_0844.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0848.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0848.jpg,Tr-me_0848.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0884.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0884.jpg,Tr-me_0884.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0887.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0887.jpg,Tr-me_0887.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0900.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0900.jpg,Tr-me_0900.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0908.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0908.jpg,Tr-me_0908.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0930.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0930.jpg,Tr-me_0930.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0931.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0931.jpg,Tr-me_0931.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0932.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0932.jpg,Tr-me_0932.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0949.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0949.jpg,Tr-me_0949.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0951.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0951.jpg,Tr-me_0951.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0956.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0956.jpg,Tr-me_0956.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0961.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0961.jpg,Tr-me_0961.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0964.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0964.jpg,Tr-me_0964.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_0965.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_0965.jpg,Tr-me_0965.txt,1
+Train,Meningioma,Meningioma,Pituitary,Tr-me_1014.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_1014.jpg,Tr-me_1014.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_1038.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_1038.jpg,Tr-me_1038.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_1041.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_1041.jpg,Tr-me_1041.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_1042.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_1042.jpg,Tr-me_1042.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_1131.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_1131.jpg,Tr-me_1131.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_1134.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_1134.jpg,Tr-me_1134.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_1182.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_1182.jpg,Tr-me_1182.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_1210.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_1210.jpg,Tr-me_1210.txt,2
+Train,Meningioma,Meningioma,Pituitary,Tr-me_1214.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/Tr-me_1214.jpg,Tr-me_1214.txt,2
+Train,Meningioma,Meningioma,Pituitary,m (26).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m (26).jpg,m (26).txt,2
+Train,Meningioma,Meningioma,Pituitary,m (44).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m (44).jpg,m (44).txt,2
+Train,Meningioma,Meningioma,Pituitary,m (49).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m (49).jpg,m (49).txt,1
+Train,Meningioma,Meningioma,Pituitary,m (50).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m (50).jpg,m (50).txt,1
+Train,Meningioma,Meningioma,Pituitary,m (51).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m (51).jpg,m (51).txt,1
+Train,Meningioma,Meningioma,Pituitary,m (52).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m (52).jpg,m (52).txt,1
+Train,Meningioma,Meningioma,Pituitary,m (53).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m (53).jpg,m (53).txt,1
+Train,Meningioma,Meningioma,Pituitary,m (53).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m (53).jpg,m (53).txt,2
+Train,Meningioma,Meningioma,Pituitary,m (54).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m (54).jpg,m (54).txt,1
+Train,Meningioma,Meningioma,Pituitary,m (54).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m (54).jpg,m (54).txt,2
+Train,Meningioma,Meningioma,Pituitary,m (55).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m (55).jpg,m (55).txt,1
+Train,Meningioma,Meningioma,Pituitary,m (81).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m (81).jpg,m (81).txt,2
+Train,Meningioma,Meningioma,Pituitary,m1(10).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m1(10).jpg,m1(10).txt,2
+Train,Meningioma,Meningioma,Pituitary,m1(113).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m1(113).jpg,m1(113).txt,2
+Train,Meningioma,Meningioma,Pituitary,m2 (117).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m2 (117).jpg,m2 (117).txt,1
+Train,Meningioma,Meningioma,Pituitary,m2 (118).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m2 (118).jpg,m2 (118).txt,1
+Train,Meningioma,Meningioma,Pituitary,m2 (125).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m2 (125).jpg,m2 (125).txt,2
+Train,Meningioma,Meningioma,Pituitary,m2 (133).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m2 (133).jpg,m2 (133).txt,2
+Train,Meningioma,Meningioma,Pituitary,m2 (155).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m2 (155).jpg,m2 (155).txt,2
+Train,Meningioma,Meningioma,Pituitary,m2 (156).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m2 (156).jpg,m2 (156).txt,2
+Train,Meningioma,Meningioma,Pituitary,m2 (159).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m2 (159).jpg,m2 (159).txt,2
+Train,Meningioma,Meningioma,Pituitary,m2 (160).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m2 (160).jpg,m2 (160).txt,2
+Train,Meningioma,Meningioma,Pituitary,m2 (161).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m2 (161).jpg,m2 (161).txt,2
+Train,Meningioma,Meningioma,Pituitary,m2 (163).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m2 (163).jpg,m2 (163).txt,2
+Train,Meningioma,Meningioma,Pituitary,m2 (175).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m2 (175).jpg,m2 (175).txt,2
+Train,Meningioma,Meningioma,Pituitary,m2 (22).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m2 (22).jpg,m2 (22).txt,2
+Train,Meningioma,Meningioma,Pituitary,m2 (23).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m2 (23).jpg,m2 (23).txt,2
+Train,Meningioma,Meningioma,Pituitary,m2 (23).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m2 (23).jpg,m2 (23).txt,3
+Train,Meningioma,Meningioma,Pituitary,m2 (24).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m2 (24).jpg,m2 (24).txt,2
+Train,Meningioma,Meningioma,Pituitary,m2 (24).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m2 (24).jpg,m2 (24).txt,3
+Train,Meningioma,Meningioma,Pituitary,m2 (25).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m2 (25).jpg,m2 (25).txt,2
+Train,Meningioma,Meningioma,Pituitary,m2 (87).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m2 (87).jpg,m2 (87).txt,2
+Train,Meningioma,Meningioma,Pituitary,m3 (104).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m3 (104).jpg,m3 (104).txt,2
+Train,Meningioma,Meningioma,Pituitary,m3 (104).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m3 (104).jpg,m3 (104).txt,3
+Train,Meningioma,Meningioma,Pituitary,m3 (113).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m3 (113).jpg,m3 (113).txt,4
+Train,Meningioma,Meningioma,Pituitary,m3 (114).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m3 (114).jpg,m3 (114).txt,2
+Train,Meningioma,Meningioma,Pituitary,m3 (120).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m3 (120).jpg,m3 (120).txt,1
+Train,Meningioma,Meningioma,Pituitary,m3 (127).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m3 (127).jpg,m3 (127).txt,2
+Train,Meningioma,Meningioma,Pituitary,m3 (162).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m3 (162).jpg,m3 (162).txt,2
+Train,Meningioma,Meningioma,Pituitary,m3 (169).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m3 (169).jpg,m3 (169).txt,2
+Train,Meningioma,Meningioma,Pituitary,m3 (188).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m3 (188).jpg,m3 (188).txt,2
+Train,Meningioma,Meningioma,Pituitary,m3 (189).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m3 (189).jpg,m3 (189).txt,2
+Train,Meningioma,Meningioma,Pituitary,m3 (203).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m3 (203).jpg,m3 (203).txt,2
+Train,Meningioma,Meningioma,Pituitary,m3 (245).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m3 (245).jpg,m3 (245).txt,2
+Train,Meningioma,Meningioma,Pituitary,m3 (47).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m3 (47).jpg,m3 (47).txt,2
+Train,Meningioma,Meningioma,Pituitary,m3 (50).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m3 (50).jpg,m3 (50).txt,2
+Train,Meningioma,Meningioma,Pituitary,m3 (54).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m3 (54).jpg,m3 (54).txt,2
+Train,Meningioma,Meningioma,Pituitary,m3 (55).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m3 (55).jpg,m3 (55).txt,2
+Train,Meningioma,Meningioma,Pituitary,m3 (73).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m3 (73).jpg,m3 (73).txt,2
+Train,Meningioma,Meningioma,Pituitary,m3 (78).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m3 (78).jpg,m3 (78).txt,1
+Train,Meningioma,Meningioma,Pituitary,m3 (79).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m3 (79).jpg,m3 (79).txt,2
+Train,Meningioma,Meningioma,Pituitary,m3 (86).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m3 (86).jpg,m3 (86).txt,2
+Train,Meningioma,Meningioma,Pituitary,m3 (87).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m3 (87).jpg,m3 (87).txt,1
+Train,Meningioma,Meningioma,Pituitary,m3 (97).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Meningioma/images/m3 (97).jpg,m3 (97).txt,1
+Train,Pituitary,Pituitary,Meningioma,p (564).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Train/Pituitary/images/p (564).jpg,p (564).txt,1
+Val,Glioma,Glioma,Pituitary,Tr-gl_0343.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Val/Glioma/images/Tr-gl_0343.jpg,Tr-gl_0343.txt,2
+Val,Glioma,Glioma,Pituitary,Tr-gl_0474.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Val/Glioma/images/Tr-gl_0474.jpg,Tr-gl_0474.txt,2
+Val,Glioma,Glioma,Pituitary,Tr-gl_1171.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Val/Glioma/images/Tr-gl_1171.jpg,Tr-gl_1171.txt,2
+Val,Glioma,Glioma,Pituitary,gg (140).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Val/Glioma/images/gg (140).jpg,gg (140).txt,2
+Val,Glioma,Glioma,Pituitary,gg (27).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Val/Glioma/images/gg (27).jpg,gg (27).txt,3
+Val,Glioma,Glioma,Pituitary,gg (277).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Val/Glioma/images/gg (277).jpg,gg (277).txt,2
+Val,Glioma,Glioma,Pituitary,gg (305).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Val/Glioma/images/gg (305).jpg,gg (305).txt,2
+Val,Glioma,Glioma,Pituitary,gg (317).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Val/Glioma/images/gg (317).jpg,gg (317).txt,2
+Val,Glioma,Glioma,Pituitary,gg (324).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Val/Glioma/images/gg (324).jpg,gg (324).txt,2
+Val,Glioma,Glioma,Pituitary,gg (409).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Val/Glioma/images/gg (409).jpg,gg (409).txt,3
+Val,Glioma,Glioma,Pituitary,gg (558).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Val/Glioma/images/gg (558).jpg,gg (558).txt,2
+Val,Glioma,Glioma,Pituitary,gg (81).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Val/Glioma/images/gg (81).jpg,gg (81).txt,2
+Val,Meningioma,Meningioma,Pituitary,Tr-meTr_0004.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Val/Meningioma/images/Tr-meTr_0004.jpg,Tr-meTr_0004.txt,2
+Val,Meningioma,Meningioma,Pituitary,Tr-me_1096.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Val/Meningioma/images/Tr-me_1096.jpg,Tr-me_1096.txt,2
+Val,Meningioma,Meningioma,Pituitary,Tr-me_1116.jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Val/Meningioma/images/Tr-me_1116.jpg,Tr-me_1116.txt,2
+Val,Meningioma,Meningioma,Pituitary,m (15).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Val/Meningioma/images/m (15).jpg,m (15).txt,3
+Val,Meningioma,Meningioma,Pituitary,m (45).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Val/Meningioma/images/m (45).jpg,m (45).txt,1
+Val,Meningioma,Meningioma,Pituitary,m (82).jpg,/content/gdrive/MyDrive/BrainTumorProject/data/raw/original_dataset/Val/Meningioma/images/m (82).jpg,m (82).txt,2

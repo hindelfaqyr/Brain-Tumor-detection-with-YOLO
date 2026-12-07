@@ -1,0 +1,8 @@
+path: /content/gdrive/MyDrive/BrainTumorProject/data/processed/yolo_dataset_4class_provisional
+train: images/train
+val: images/val
+names:
+  0: Glioma
+  1: Meningioma
+  2: No Tumor
+  3: Pituitary
