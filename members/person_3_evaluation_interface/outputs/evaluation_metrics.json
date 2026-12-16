@@ -1,0 +1,10 @@
+{
+    "model": "YOLO11n",
+    "dataset": "YOLO_Dataset_4Classes_Provisional",
+    "split": "validation",
+    "images": 512,
+    "Precision": 0.9628813904177418,
+    "Recall": 0.9281496182501718,
+    "mAP50": 0.9733721957141224,
+    "mAP50-95": 0.7751837233253063
+}
